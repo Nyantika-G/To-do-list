@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(228, 223, 218);
+}
+
+.container{
+    background-color: rgb(202, 236, 225);
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 20px;
+    border-radius: 50px;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 5px #00ffff,
+                0 0 10px #00ffff,
+                0 0 20px #00ffff;
+
+}
+
+h1{
+    margin-left: 100px;
+}
+
+.input{
+    margin-left: 20px;
+    border-color: #00ffff;
+}
+
+.text{
+    border-radius: 20px;
+    padding: 10px;
+    font-size: larger;
+    border-color: aqua;
+}
+
+button{
+    border-radius: 20px;
+    padding: 10px;
+    font-size: larger;
+}
+
+button:hover{
+    background-color: rgb(23, 235, 235);
+    transition: 5.0s;
+}
